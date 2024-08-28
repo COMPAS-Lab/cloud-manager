@@ -78,7 +78,7 @@ import {
 } from 'src/queries/accountAgreements';
 import Button from 'src/components/Button';
 
-const DEFAULT_IMAGE = '7127f41a-be1e-468d-b296-fb2d09ce549e';
+const DEFAULT_IMAGE = 'ff09af85-61be-4733-98fb-e8d82ee9802b';
 const DEFAULT_CPU_TYPE = 'Any';
 
 interface State {
